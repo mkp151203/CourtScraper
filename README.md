@@ -2,12 +2,18 @@
 
 A comprehensive web application for searching and retrieving case details from Indian High Courts and District Courts through official eCourts portals.
 
+## 🎥 Video Demo
+
+Watch the explanation video to see how the scraper works:
+
+[Watch on YouTube](https://youtu.be/5qRLVz8S41s)
+
 ## Features
 
 ✅ **Multi-Court Support**
 - All Indian High Courts (25+ courts)
 - All District & Taluka Courts across India
-
+  
 ✅ **Complete Case Information**
 - Case details (Filing date, registration number, CNR)
 - Party information (Petitioners & Respondents)
